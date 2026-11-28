@@ -77,6 +77,4 @@ Or open any `.db` file in DB Browser for SQLite and run the queries from `querie
 
 ## Note on databases and charts
 
-The SQLite `.db` files and chart `.png` images are generated files and are not stored in this
-repository. Run `python3 build_portfolio.py` to recreate all three databases, the CSV results,
-the charts, and the dashboard locally.
+The SQLite `.db` files and chart `.png` images are included in this repository, so the projects and dashboard work as-is. They are also generated files: run `python3 build_portfolio.py` to recreate all three databases, the CSV results, the charts, and the dashboard locally.
