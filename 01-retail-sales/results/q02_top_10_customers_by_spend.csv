@@ -1,0 +1,11 @@
+customer_id,customer,city,state,orders,total_spent
+64,Sarah Brown,Birmingham,AL,8,3160.58
+48,Barbara Anderson,Jackson,MS,6,2792.55
+84,Patricia Williams,Jackson,MS,9,2700.53
+58,Susan Lopez,Nashville,TN,7,2593.57
+60,Richard Hernandez,Huntsville,AL,6,2554.58
+114,Charles Rodriguez,Birmingham,AL,4,2504.66
+67,Michael Gonzalez,Birmingham,AL,6,2487.57
+29,Barbara Davis,Montgomery,AL,7,2472.61
+96,David Garcia,Memphis,TN,6,2466.61
+20,Jennifer Moore,Mobile,AL,7,2286.71
