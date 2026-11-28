@@ -1,0 +1,11 @@
+asset_type,make_model,location,tickets
+Phone,iPhone 14,Huntsville Office,11
+Laptop,Dell Latitude 5440,Remote,10
+Phone,iPhone 14,Huntsville Office,10
+Printer,Xerox VersaLink C405,Montgomery Office,9
+Monitor,Dell P2422H,Remote,9
+Monitor,Dell P2422H,Montgomery Office,9
+Printer,Xerox VersaLink C405,Remote,9
+Monitor,Dell P2422H,Montgomery Office,9
+Network,Cisco Catalyst Switch,Huntsville Office,9
+Printer,Xerox VersaLink C405,Huntsville Office,9

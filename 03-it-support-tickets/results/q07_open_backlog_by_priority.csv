@@ -1,0 +1,5 @@
+priority,open_tickets,avg_days_open
+Critical,11,114.0
+High,20,192.0
+Medium,47,168.0
+Low,44,162.0
