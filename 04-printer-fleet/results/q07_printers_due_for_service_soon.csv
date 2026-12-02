@@ -1,0 +1,11 @@
+printer_id,model,site_name,location,current_meter,pages_since_black_toner,black_toner_yield,pct_of_yield_used
+8,Xerox VersaLink C505,Riverbend Middle School,Media Center,160005,11666,12100,96.0
+33,Xerox AltaLink C8170,District Central Office,Finance Office,207094,56729,59000,96.0
+2,Xerox VersaLink C505,Maple Grove Elementary School,Library,87884,11481,12100,95.0
+32,Xerox AltaLink C8170,District Central Office,Executive Office,130423,54879,59000,93.0
+6,Xerox AltaLink C8170,Riverbend Middle School,Main Office,146918,52660,59000,89.0
+40,Xerox AltaLink C8170,Pinewood Elementary School,Front Office,223195,50351,59000,85.0
+12,Xerox AltaLink C8170,Oakmont High School,Media Center,158517,48381,59000,82.0
+18,Xerox VersaLink C505,Cedar Ridge Elementary School,Library,130064,9261,12100,77.0
+16,Xerox VersaLink C505,Oakmont High School,Room 204,89103,8940,12100,74.0
+21,Xerox AltaLink C8170,Northgate Middle School,Main Office,150496,42659,59000,72.0

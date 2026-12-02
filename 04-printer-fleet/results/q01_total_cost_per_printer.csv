@@ -1,0 +1,11 @@
+printer_id,model,site_name,location,service_events,total_supply_cost,pages_printed
+11,Xerox AltaLink C8170,Oakmont High School,Main Office,12,3255.0,108381
+26,Xerox AltaLink C8170,Willow Creek High School,Main Office,11,2935.0,96274
+33,Xerox AltaLink C8170,District Central Office,Finance Office,11,2560.0,94741
+20,Xerox AltaLink C8170,Cedar Ridge Elementary School,Front Office,10,2485.0,95898
+27,Xerox AltaLink C8170,Willow Creek High School,Library,10,2485.0,110005
+15,Xerox VersaLink C505,Oakmont High School,Guidance Office,16,2425.0,43418
+16,Xerox VersaLink C505,Oakmont High School,Room 204,19,2270.0,52112
+25,Xerox VersaLink C505,Northgate Middle School,Room 118,16,2250.0,51506
+5,Xerox VersaLink C505,Maple Grove Elementary School,Room 112,15,2115.0,50726
+17,Xerox VersaLink C505,Cedar Ridge Elementary School,Main Office,16,2105.0,46820
